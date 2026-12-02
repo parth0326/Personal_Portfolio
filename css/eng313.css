@@ -193,7 +193,9 @@ body.light .resume-meta { color: #4a5568; }
 }
 
 @media print {
-  .navbar, .bottom-nav, .course-nav, .page-end-nav, .skip-link { display: none !important; }
+  .navbar, .bottom-nav, .course-nav, .page-end-nav, .skip-link, .footer, .breadcrumb, .download-row, .toc { display: none !important; }
+  .doc figure { break-inside: avoid; }
+  .doc h2, .doc h3 { break-after: avoid; }
   .page-wrap { padding: 0; }
 }
 
