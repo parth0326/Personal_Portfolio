@@ -11,8 +11,8 @@
   --accent-dim:  rgba(0, 212, 170, 0.12);
   --accent-2:    #0ea5e9;
   --text:        #cdd9e5;
-  --text-muted:  #636e7b;
-  --text-dim:    #3d4a56;
+  --text-muted:  #8b98a5;
+  --text-dim:    #7d8995;
   --font-mono:   'JetBrains Mono', monospace;
   --font-sans:   'Inter', sans-serif;
   --radius:      6px;
@@ -40,11 +40,11 @@ body.light {
   --surface:    #ffffff;
   --surface-2:  #f0f3f7;
   --border:     #d0d7e2;
-  --accent:     #00a884;
-  --accent-dim: rgba(0, 168, 132, 0.1);
+  --accent:     #007a60;
+  --accent-dim: rgba(0, 122, 96, 0.1);
   --text:       #1a2332;
   --text-muted: #5a6780;
-  --text-dim:   #9aa5b4;
+  --text-dim:   #5f6a7d;
   --nav-bg:     rgba(245, 247, 250, 0.9);
   --bottom-nav-bg: rgba(238, 241, 245, 0.95);
 
@@ -100,6 +100,7 @@ ul { list-style: none; }
 @keyframes blink { 50% { opacity: 0; } }
 
 .nav-links { display: flex; gap: 2rem; }
+@media (max-width: 1100px) and (min-width: 769px) { .nav-links { gap: 1.2rem; } }
 .nav-links a {
   font-family: var(--font-mono);
   font-size: 0.82rem;
