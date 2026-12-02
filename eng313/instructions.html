@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Instructions: Turn On Google 2-Step Verification | Parth Patel</title>
+  <meta name="description" content="Step-by-step instructions by Parth Patel for turning on Google 2-Step Verification with Google Authenticator and saving backup codes." />
+  <meta name="author" content="Parth Patel" />
+  <meta name="theme-color" content="#080c0f" />
+  <meta property="og:title" content="Instructions: Turn On Google 2-Step Verification | Parth Patel" />
+  <meta property="og:description" content="Step-by-step instructions by Parth Patel for turning on Google 2-Step Verification with Google Authenticator and saving backup codes." />
+  <meta property="og:url" content="https://parthpatelportfolio.org/eng313/instructions.html" />
+  <meta property="og:type" content="article" />
+  <link rel="canonical" href="https://parthpatelportfolio.org/eng313/instructions.html" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/eng313.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="navbar" aria-label="Main">
+    <a href="../" class="nav-logo" aria-label="Parth Patel, home">pp<span class="cursor-blink">_</span></a>
+    <ul class="nav-links">
+      <li><a href="../">home</a></li>
+      <li><a href="../#about">about</a></li>
+      <li><a href="../#experience">experience</a></li>
+      <li><a href="../#projects">projects</a></li>
+      <li><a href="index.html" class="active" aria-current="true">eng 313</a></li>
+      <li><a href="../#contact">contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" aria-label="Toggle light and dark mode" title="Toggle light/dark mode">
+        <span class="theme-icon" aria-hidden="true">&#9790;</span>
+      </button>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    </div>
+  </nav>
+
+  <main id="main" class="page-wrap">
+    <div class="container">
+      <p class="breadcrumb"><a href="../">home</a><span aria-hidden="true">/</span><a href="index.html">eng 313</a><span aria-hidden="true">/</span>instructions</p>
+      <nav class="course-nav" aria-label="ENG 313 pages">
+        <a href="index.html">overview</a>
+        <a href="resume.html">resume &amp; cover letter</a>
+        <a href="description.html">technical description</a>
+        <a href="instructions.html" aria-current="page">instructions</a>
+        <a href="user-testing.html">user testing</a>
+      </nav>
+      <article class="doc">
+        <h1>How to Turn On 2-Step Verification for Your Google Account</h1>
+        <p class="lede">Protect your Google account with a second sign-in step, so a stolen password alone isn't enough to get in. Time needed: about 5 to 20 minutes, done once.</p>
+
+        <div class="context-box">
+          <span class="label">about the author</span>
+          <p>I'm a cybersecurity major at Miami University, with coursework in Network Security, Software Security, and Data Security. Stolen and guessed passwords are one of the easiest ways into an account, and 2-Step Verification is one of the simplest protections a non-technical person can set up. I wrote these instructions for ENG 313 and revised them after a <a href="user-testing.html">usability test with two first-time users</a>.</p>
+        </div>
+
+        <div class="download-row">
+          <a class="btn btn-primary" href="../assets/eng313/2-step-verification-instructions.pdf" target="_blank" rel="noopener">Download printable version (PDF)</a>
+          <a class="btn btn-ghost" href="#troubleshooting">Jump to troubleshooting</a>
+        </div>
+
+        <nav class="toc" aria-label="On this page">
+          <p>on this page</p>
+          <ol>
+            <li><a href="#introduction">Introduction</a></li>
+            <li><a href="#before">Before you start</a></li>
+            <li><a href="#need">What you will need</a></li>
+            <li><a href="#part1">Part 1: Get the app ready</a></li>
+            <li><a href="#part2">Part 2: Turn on 2-Step Verification</a></li>
+            <li><a href="#part3">Part 3: Connect the authenticator app</a></li>
+            <li><a href="#part4">Part 4: Save your backup codes</a></li>
+            <li><a href="#after">After setup</a></li>
+            <li><a href="#troubleshooting">Troubleshooting</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="introduction">Introduction</h2>
+        <p>You most likely have more than one Google account, and each one holds your email, school files, photos, and logins for other websites and apps. If someone steals or guesses your password, they can get everything in the account.</p>
+        <p>2-Step Verification fixes this by adding a second prompt after you sign in, where you type a 6-digit code from an app on your phone. Even if someone has your password, they can't get in without that code. Google can also text you a code, but the authenticator app is safer because the codes are created on your phone and can't be intercepted through your phone number.</p>
+        <p>These instructions are for anyone who has a personal Google account and a smartphone (iPhone or Android) but has never set up an authenticator app. You do not need any technical background.</p>
+
+        <h2 id="before">Before you start</h2>
+        <ul>
+          <li>These instructions are only for <strong>personal</strong> Google accounts. If you use a school or work account, your organization may control these settings, so check with your IT department first.</li>
+          <li>These instructions only cover the Google Authenticator app. They do not cover other sign-in options like passkeys or security keys.</li>
+          <li>The instructions are split into four parts: (1) getting the app ready, (2) turning on 2-Step Verification, (3) connecting the app to your account, and (4) saving your backup codes. There is a troubleshooting table at the end if something goes wrong.</li>
+          <li>Read through all the steps once before you start.</li>
+          <li>Keep your phone and computer next to each other, since you will be switching between them.</li>
+        </ul>
+
+        <h2 id="need">What you will need</h2>
+        <ul>
+          <li>A smartphone (iPhone or Android)</li>
+          <li>A laptop or desktop computer</li>
+          <li>Your Google account password</li>
+          <li>A pen and a sheet of paper, or a printer</li>
+        </ul>
+        <figure class="sketch">
+          <img src="../assets/eng313/instructions/figure-1.jpg" width="466" height="610" loading="lazy" alt="Hand-drawn sketch of the supplies: a phone, a laptop, a password field, and a sheet of paper with a pen." />
+          <figcaption><strong>Figure 1.</strong> What you need before you begin.</figcaption>
+        </figure>
+
+        <div class="warning-box" role="note">
+          <p><strong>WARNING:</strong> If you lose your phone and do not have your backup codes, you could be locked out of your Google account for good. Do not skip Part 4.</p>
+          <p><strong>WARNING:</strong> Never share your QR code, the 6-digit codes, or the backup codes with anyone. Google will never ask you for them.</p>
+        </div>
+
+        <h3>Terms used in these instructions</h3>
+        <dl>
+          <dt>2-Step Verification</dt>
+          <dd>An extra step when you sign in. After your password, Google asks for a code from your phone.</dd>
+          <dt>Google Authenticator</dt>
+          <dd>A free app that creates a new 6-digit code every 30 seconds.</dd>
+          <dt>QR code</dt>
+          <dd>A square barcode that your phone's camera can scan.</dd>
+          <dt>Backup codes</dt>
+          <dd>One-time codes you can use to sign in if you don't have your phone with you.</dd>
+        </dl>
+
+        <h2 id="part1">Part 1: Get the app ready</h2>
+        <ol>
+          <li>On your phone, open the <strong>App Store</strong> (iPhone) or <strong>Google Play Store</strong> (Android).</li>
+          <li>Search for <strong>Google Authenticator</strong>.</li>
+          <li>Tap <strong>Get</strong> or <strong>Install</strong>. The app icon appears on your home screen.
+            <figure class="sketch">
+              <img src="../assets/eng313/instructions/figure-2.jpg" width="447" height="687" loading="lazy" alt="Hand-drawn phone screen showing the app store search bar with Google Authenticator typed in and the app's install button." />
+              <figcaption><strong>Figure 2.</strong> Installing Google Authenticator.</figcaption>
+            </figure>
+          </li>
+          <li>Open the app and tap <strong>Get Started</strong>.</li>
+          <li>Sign in with the same Google account you are protecting.
+            <p class="note">Note: Do not skip signing in. Signing in backs up your codes in case you get a new phone.</p>
+          </li>
+        </ol>
+
+        <h2 id="part2">Part 2: Turn on 2-Step Verification</h2>
+        <ol start="6">
+          <li>On your computer, go to <a href="https://myaccount.google.com" target="_blank" rel="noopener">myaccount.google.com</a>.
+            <p class="note">Note: If you are not already signed in, sign in with your Google account password.</p>
+          </li>
+          <li>Click <strong>Security</strong> in the menu on the left side of the screen. On some accounts it is called <strong>Security &amp; sign-in</strong>.
+            <figure class="sketch">
+              <img src="../assets/eng313/instructions/figure-3.jpg" width="666" height="441" loading="lazy" alt="Hand-drawn browser window at myaccount.google.com with the left menu showing Home, Personal info, Security, and Sharing. Security is circled and an arrow points to it." />
+              <figcaption><strong>Figure 3.</strong> The Security tab on the left side of the page.</figcaption>
+            </figure>
+          </li>
+          <li>Scroll down to the section called <strong>How you sign in to Google</strong>. It is easy to scroll past, so go slowly.</li>
+          <li>Click <strong>2-Step Verification</strong>.
+            <figure class="sketch">
+              <img src="../assets/eng313/instructions/figure-4.jpg" width="488" height="494" loading="lazy" alt="Hand-drawn close-up of the How you sign in to Google section, with an arrow pointing to the 2-Step Verification option above Password and Recovery phone." />
+              <figcaption><strong>Figure 4.</strong> Where to find 2-Step Verification.</figcaption>
+            </figure>
+          </li>
+          <li>Click <strong>Turn on 2-Step Verification</strong>.
+            <p class="note">Note: If Google asks for your phone number, type it in and enter the code Google texts you. The text can take up to a minute to show up.</p>
+          </li>
+        </ol>
+
+        <h2 id="part3">Part 3: Connect the authenticator app</h2>
+        <ol start="11">
+          <li>On the 2-Step Verification page, click <strong>Authenticator</strong>.</li>
+          <li>Click <strong>Set up authenticator</strong>. A QR code appears on your computer screen.</li>
+          <li>On your phone, open Google Authenticator and tap the <strong>+</strong> button in the bottom right corner.</li>
+          <li>Tap <strong>Scan a QR code</strong>.</li>
+          <li>Hold your phone about a foot away from the computer screen so the QR code fits inside the box on your phone. The app scans it automatically, and a 6-digit code appears in the app.
+            <figure class="sketch">
+              <img src="../assets/eng313/instructions/figure-5.jpg" width="446" height="525" loading="lazy" alt="Hand-drawn laptop showing a QR code on screen, with a hand holding a phone up to scan it from a short distance." />
+              <figcaption><strong>Figure 5.</strong> Scanning the QR code with your phone.</figcaption>
+            </figure>
+          </li>
+          <li>On your computer, click <strong>Next</strong>. A new screen opens with a box for the 6-digit code.</li>
+          <li>Look at the app on your phone and wait for a new code to appear. Then type it into the box on your computer right away.
+            <p class="note">Note: The code changes every 30 seconds. If you start typing a code that is about to change, it will expire before you finish. The circle next to the code shows how much time is left.</p>
+            <figure class="sketch">
+              <img src="../assets/eng313/instructions/figure-6.jpg" width="479" height="515" loading="lazy" alt="Hand-drawn phone showing a 6-digit code with a timer circle, labeled that the code changes every 30 seconds, next to a computer box labeled Enter code." />
+              <figcaption><strong>Figure 6.</strong> Typing the code from the app into your computer.</figcaption>
+            </figure>
+          </li>
+          <li>Click <strong>Verify</strong>.</li>
+        </ol>
+
+        <h2 id="part4">Part 4: Save your backup codes</h2>
+        <ol start="19">
+          <li>Go back to the 2-Step Verification page and click <strong>Backup codes</strong>.</li>
+          <li>Click <strong>Get backup codes</strong>. Google shows a list of 10 codes.</li>
+        </ol>
+        <div class="warning-box" role="note">
+          <p><strong>WARNING:</strong> These codes are the only way to get back into your account if you lose your phone. Save all 10 codes, not just a few of them.</p>
+        </div>
+        <ol start="21">
+          <li>Write all 10 codes on a sheet of paper, or click <strong>Print</strong> to print them.
+            <p class="note">Note: Do not take a screenshot or keep the codes only on your phone. If you lose your phone, you lose the codes too. Clicking <strong>Download</strong> to save a copy on your computer is okay, but keep a paper copy as well.</p>
+            <p class="note">Note: The codes never expire, but each code only works once. If you ever click <strong>Get new codes</strong>, your old codes stop working, so save the new codes the same way you saved the old ones.</p>
+          </li>
+          <li>Keep the paper somewhere safe at home, like a desk drawer. Do not keep it in your phone case, wallet, or backpack, since those can get lost or stolen with your phone.
+            <figure class="sketch">
+              <img src="../assets/eng313/instructions/figure-7.jpg" width="329" height="406" loading="lazy" alt="Hand-drawn sheet of paper listing backup codes, with a check mark and an arrow pointing to a desk drawer." />
+              <figcaption><strong>Figure 7.</strong> Saving your backup codes somewhere safe.</figcaption>
+            </figure>
+          </li>
+        </ol>
+
+        <h2 id="after">After setup</h2>
+        <p>Once all the steps are done, your account is protected. The next time you sign in on a new device, Google will ask for your password and then a 6-digit code. Open Google Authenticator, type the code that is shown, and you are in. If you ever lose your phone, you can use one of your backup codes to sign in, then set up the app again on your new phone.</p>
+
+        <h2 id="troubleshooting">Troubleshooting</h2>
+        <p>If something doesn't work, find your problem in the left column and try the fix next to it.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>Common problems and fixes</caption>
+            <thead><tr><th scope="col">Problem</th><th scope="col">Cause</th><th scope="col">Fix</th></tr></thead>
+            <tbody>
+              <tr><td>Google says the code is wrong.</td><td>The code expired before it was typed in.</td><td>Wait for a new code to appear in the app and type it right away.</td></tr>
+              <tr><td>The app won't scan the QR code.</td><td>The phone is too close, too far, or the screen is too dim.</td><td>Hold the phone about a foot away and turn up your computer's brightness.</td></tr>
+              <tr><td>I lost my phone.</td><td>The app is on the lost phone.</td><td>Sign in with one of your backup codes, then repeat Parts 1 and 3 on your new phone.</td></tr>
+              <tr><td>I don't see "Security" on the left.</td><td>Your browser window is too narrow, or the tab is called "Security &amp; sign-in."</td><td>Make the window bigger or click the menu icon (three lines) in the top left corner. Look for "Security &amp; sign-in."</td></tr>
+              <tr><td>I lost my backup codes or used most of them.</td><td>Each code only works once.</td><td>Go to the 2-Step Verification page, click Backup codes, and get a new set of 10. Your old codes stop working.</td></tr>
+              <tr><td>I didn't get a text code from Google.</td><td>The message is delayed or the number was mistyped.</td><td>Wait one minute, then click "Resend," or check that the number is correct.</td></tr>
+              <tr><td>The code is always wrong, even when I type it fast.</td><td>The phone's clock is off.</td><td>Set your phone's date and time to "Automatic" in Settings.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="more-help">More help from Google</h2>
+        <ul>
+          <li><a href="https://support.google.com/accounts/answer/185839" target="_blank" rel="noopener">Turn on 2-Step Verification</a> (Google Account Help)</li>
+          <li><a href="https://support.google.com/accounts/answer/1066447" target="_blank" rel="noopener">Get verification codes with Google Authenticator</a> (Google Account Help)</li>
+          <li><a href="https://support.google.com/accounts/answer/1187538" target="_blank" rel="noopener">Sign in with backup codes</a> (Google Account Help)</li>
+          <li><a href="https://support.google.com/accounts/answer/185834" target="_blank" rel="noopener">Fix common issues with 2-Step Verification</a> (Google Account Help)</li>
+        </ul>
+      </article>
+      <nav class="page-end-nav" aria-label="Previous and next page"><a href="description.html">&larr; technical description</a><a href="user-testing.html">user testing &rarr;</a></nav>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Parth Patel &mdash; ENG 313 B: Technical Writing, Miami University, Fall 2026 &nbsp;/&nbsp; <a href="index.html#credits">credits &amp; sources</a> &nbsp;/&nbsp; <a href="../">back to home</a></p>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="Mobile">
+    <a href="../" class="bottom-nav-item"><span class="bottom-nav-icon" aria-hidden="true">&#9651;</span><span>home</span></a>
+    <a href="index.html" class="bottom-nav-item active"><span class="bottom-nav-icon" aria-hidden="true">&#9998;</span><span>eng 313</span></a>
+    <a href="resume.html" class="bottom-nav-item"><span class="bottom-nav-icon" aria-hidden="true">&#9670;</span><span>resume</span></a>
+    <a href="../#contact" class="bottom-nav-item"><span class="bottom-nav-icon" aria-hidden="true">&#9711;</span><span>contact</span></a>
+  </nav>
+
+  <script src="../js/page.js"></script>
+</body>
+</html>

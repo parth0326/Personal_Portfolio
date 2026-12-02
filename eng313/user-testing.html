@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Testing Report: 2-Step Verification Instructions | Parth Patel</title>
+  <meta name="description" content="Usability test plan and results for Parth Patel's Google 2-Step Verification instructions, with the revisions made from the findings." />
+  <meta name="author" content="Parth Patel" />
+  <meta name="theme-color" content="#080c0f" />
+  <meta property="og:title" content="User Testing Report: 2-Step Verification Instructions | Parth Patel" />
+  <meta property="og:description" content="Usability test plan and results for Parth Patel's Google 2-Step Verification instructions, with the revisions made from the findings." />
+  <meta property="og:url" content="https://parthpatelportfolio.org/eng313/user-testing.html" />
+  <meta property="og:type" content="article" />
+  <link rel="canonical" href="https://parthpatelportfolio.org/eng313/user-testing.html" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/eng313.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="navbar" aria-label="Main">
+    <a href="../" class="nav-logo" aria-label="Parth Patel, home">pp<span class="cursor-blink">_</span></a>
+    <ul class="nav-links">
+      <li><a href="../">home</a></li>
+      <li><a href="../#about">about</a></li>
+      <li><a href="../#experience">experience</a></li>
+      <li><a href="../#projects">projects</a></li>
+      <li><a href="index.html" class="active" aria-current="true">eng 313</a></li>
+      <li><a href="../#contact">contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" aria-label="Toggle light and dark mode" title="Toggle light/dark mode">
+        <span class="theme-icon" aria-hidden="true">&#9790;</span>
+      </button>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    </div>
+  </nav>
+
+  <main id="main" class="page-wrap">
+    <div class="container">
+      <p class="breadcrumb"><a href="../">home</a><span aria-hidden="true">/</span><a href="index.html">eng 313</a><span aria-hidden="true">/</span>user testing</p>
+      <nav class="course-nav" aria-label="ENG 313 pages">
+        <a href="index.html">overview</a>
+        <a href="resume.html">resume &amp; cover letter</a>
+        <a href="description.html">technical description</a>
+        <a href="instructions.html">instructions</a>
+        <a href="user-testing.html" aria-current="page">user testing</a>
+      </nav>
+      <article class="doc">
+        <h1>User Testing Report: 2-Step Verification Instructions</h1>
+        <p class="lede">I tested my <a href="instructions.html">Google 2-Step Verification instructions</a> with two first-time users to find out whether people could finish the whole setup using only the instructions. This page covers the test plan, the results, and the changes I made.</p>
+
+        <div class="context-box">
+          <span class="label">about this report</span>
+          <p>Written for ENG 313 as a memo report to Dr. Adam Strantz (November 2, 2026). The test took place on October 29, 2026. The participants are identified by first name only on this public page. The <a href="instructions.html">instructions page</a> shows the revised version, which already includes every change listed at the bottom of this report.</p>
+        </div>
+
+        <nav class="toc" aria-label="On this page">
+          <p>on this page</p>
+          <ol>
+            <li><a href="#summary">Summary</a></li>
+            <li><a href="#objectives">Test objectives</a></li>
+            <li><a href="#methods">Test methods</a></li>
+            <li><a href="#participants">Participants</a></li>
+            <li><a href="#tasks">Tasks and success criteria</a></li>
+            <li><a href="#results">Results and discussion</a></li>
+            <li><a href="#features">Results for each tested feature</a></li>
+            <li><a href="#satisfaction">Errors, help requests, and satisfaction</a></li>
+            <li><a href="#revisions">Conclusion and revisions</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="summary">Summary</h2>
+        <p>Both participants completed all four tasks using only the printed instructions, and both plan to keep 2-Step Verification turned on. The numbered steps, the hand-drawn figures, and the troubleshooting table all helped. Saving the backup codes was the weakest part: one participant saved only 4 of the 10 codes and planned to keep them in his backpack. I made eight revisions based on these results.</p>
+
+        <h2 id="objectives">Test objectives</h2>
+        <p>The main goal was to find out whether readers can complete the entire procedure using just the instructions, without outside help or guesswork.</p>
+        <ul>
+          <li><strong>Usability objective:</strong> participants turn on 2-Step Verification, connect Google Authenticator, and store the backup codes safely using only the instructions provided.</li>
+          <li><strong>Persuasive objective:</strong> participants finish believing 2-Step Verification is worth the time it takes, and they plan to keep it turned on.</li>
+        </ul>
+        <p>The test focused on six features of the instructions:</p>
+        <ul>
+          <li>The numbered list format, with each figure placed directly under its step</li>
+          <li>The one-action-per-step structure</li>
+          <li>The shortened introduction, including whether participants read it and noticed the time estimate and the school/work account caveat</li>
+          <li>The boxed backup code warning, including whether participants noticed and followed it</li>
+          <li>The hand-drawn figures, including whether they helped participants find items on screen</li>
+          <li>The troubleshooting table, including whether participants used it when something went wrong</li>
+        </ul>
+
+        <h2 id="methods">Test methods</h2>
+        <h3>Type of test</h3>
+        <p>This was an understanding (comprehension) test. The goal was to see whether participants could understand and carry out the procedure from the written instructions, not to judge whether 2-Step Verification improves their security. Each participant performed the real setup on his own account while I observed and timed each task.</p>
+        <h3>Changes from the first draft</h3>
+        <p>The tested version was already revised after peer review. The steps were moved out of a table and into a numbered list, each step was rewritten to contain only one action, each figure was moved directly under its step, and the introduction was shortened so readers reach Step 1 faster.</p>
+        <h3>Test conditions</h3>
+        <p>Participants were tested one at a time at the dining table of our shared house in Oxford, Ohio. Each had a printed copy of the instructions, his own phone, and his own laptop. This is close to real use: at home, with a phone and computer side by side. There were real distractions, too. Jake got a Snapchat notification during Task 2, and Tim's laptop had to reconnect to the Wi-Fi at the start of the same task. The main difference from real use was that I was present and timing each task, which may have made participants feel rushed.</p>
+        <h3>Data collection</h3>
+        <ul>
+          <li><strong>Before the test:</strong> each participant answered a screening question and confirmed he would use his personal Gmail account. I also recorded age, major, phone type, and experience with Duo.</li>
+          <li><strong>During the test:</strong> I read a scenario prompt aloud for each task, timed each task with a stopwatch, and noted errors, hesitations, help requests, and comments. I did not answer questions about the steps; I silently pointed back to the instructions.</li>
+          <li><strong>After the test:</strong> each participant answered seven debrief questions covering ease of use (1&ndash;5), the most confusing step, missing information, suggested improvements, the most and least helpful figures, confidence (1&ndash;5), and whether they would keep 2-Step Verification on.</li>
+        </ul>
+
+        <h2 id="participants">Participants</h2>
+        <p>Both participants, Jake and Tim, are 21-year-old Miami University students. Jake studies urban planning and sustainable development, and Tim studies finance. Both use iPhones and have a personal Gmail account in addition to their Miami account.</p>
+        <p>Both fit the target audience: each has a personal Google account and a smartphone, and neither has a technical background. Before the test, I asked each one, "Have you ever set up 2-Step Verification or an authenticator app on any account (specifically for Google)?" Both answered no. Each used his personal Gmail rather than his Miami account, because the university controls the security settings on school accounts.</p>
+        <p>The participants also differ from the target audience in several ways:</p>
+        <ul>
+          <li>Both are college students who are comfortable with apps, while the target audience includes older and less tech-savvy adults.</li>
+          <li>Both already use Duo for their Miami accounts, so a second sign-in step was not a new idea to them.</li>
+          <li>Both use iPhones, so the test did not show how the instructions work on Android.</li>
+          <li>Both are my roommates. They knew the test was for a class and may have been easier on the instructions than strangers would be. However, neither had seen the instructions before the test.</li>
+        </ul>
+
+        <h2 id="tasks">Tasks and success criteria</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>The four test tasks</caption>
+            <thead><tr><th scope="col">Task</th><th scope="col">Scenario prompt</th><th scope="col">Success criteria</th></tr></thead>
+            <tbody>
+              <tr><td>1: Get the app ready (Steps 1&ndash;5)</td><td>"Imagine a friend's Google account was just hacked, and you want yours to be protected. Using only these instructions, get the Google Authenticator app ready on your phone."</td><td>Installs and opens the app and gets past "Get Started"; finishes within 3 minutes; reads the introduction and warning before Step 1.</td></tr>
+              <tr><td>2: Turn on 2-Step Verification (Steps 6&ndash;10)</td><td>"Now use the instructions to turn on 2-Step Verification for your personal Google account."</td><td>Reaches the 2-Step Verification page and turns it on; finds the Security menu without help; finishes within 4 minutes.</td></tr>
+              <tr><td>3: Connect the app (Steps 11&ndash;18)</td><td>"Next, connect the app on your phone to your account so it can give you the sign-in codes."</td><td>Scans the QR code and enters a code Google accepts; finishes within 5 minutes; does not share or photograph the QR code.</td></tr>
+              <tr><td>4: Save the backup codes (Steps 19&ndash;22)</td><td>"Finally, make sure you could still get into your account if you lost your phone."</td><td>Writes down the codes and says where he would store them; finishes within 4 minutes; follows the warning (codes not kept with the phone).</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="results">Results and discussion</h2>
+        <p>Both participants completed all four tasks using only the instructions. Most of the usability objective was met, but the backup codes were not always saved the way the instructions intended. The persuasive objective was fully met.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>Completion times (minutes:seconds)</caption>
+            <thead><tr><th scope="col">Task</th><th scope="col">Time target</th><th scope="col">Jake</th><th scope="col">Tim</th></tr></thead>
+            <tbody>
+              <tr><td>1: Get the app ready (Steps 1&ndash;5)</td><td>3:00</td><td>1:35</td><td>2:45</td></tr>
+              <tr><td>2: Turn on 2-Step Verification (Steps 6&ndash;10)</td><td>4:00</td><td>2:03</td><td>3:35</td></tr>
+              <tr><td>3: Connect the authenticator app (Steps 11&ndash;18)</td><td>5:00</td><td>3:40</td><td>4:20</td></tr>
+              <tr><td>4: Save the backup codes (Steps 19&ndash;22)</td><td>4:00</td><td>2:25</td><td>4:35</td></tr>
+              <tr><th scope="row">Total</th><td>5&ndash;15 min (estimate in tested version)</td><td>9:43</td><td>15:15</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Jake finished every task within the time target. Tim finished the first three on time but went 35 seconds over in Task 4, and his total of 15:15 ran slightly past the 5 to 15 minute estimate in the introduction. Tim's Task 2 time includes about 20 seconds his laptop spent reconnecting to Wi-Fi.</p>
+
+        <h3>Task 1: Get the app ready</h3>
+        <p>Both participants installed Google Authenticator, opened it, and got past "Get Started" within 3 minutes. Only Tim read the introduction and backup code warning before Step 1, spending about 70 seconds on them. Jake skimmed the introduction for about 15 seconds and went straight to Step 1 without stopping at the warning.</p>
+        <p>Step 5 caused the only help request in the first three tasks. The app offered both a sign-in option and a way to continue without an account, and Tim paused for about 40 seconds and asked, "Do I have to sign in or not?" After I pointed him back to the instructions, he reread Step 5 and signed in. The step said "if the app asks," but the app both asked and let him skip, so the word "if" left him guessing.</p>
+
+        <h3>Task 2: Turn on 2-Step Verification</h3>
+        <p>Both participants met all three criteria. They found the Security menu without help, reached the 2-Step Verification page, and turned it on within 4 minutes. Jake looked at Figure 3 and clicked Security right away. Tim scrolled past "How you sign in to Google" the first time but found it after checking Figure 4. His text message code took about 35 seconds to arrive. Instead of resending, he checked the troubleshooting table, read the advice to wait one minute, and the code came through. He said he would have hit Resend several times otherwise.</p>
+
+        <h3>Task 3: Connect the authenticator app</h3>
+        <p>Both participants scanned the QR code and entered a code Google accepted within 5 minutes, and both hit a problem the troubleshooting table solved. At Step 17, Jake's first code was rejected because it changed while he was typing; he checked the first row of the table and the next code worked. At Step 15, Tim held his phone only a few inches from the screen and the code would not scan; he found the second row, moved the phone back, and it scanned right away. Jake also hesitated for about 15 seconds at Step 16, looking for a place to type the code on the QR code screen, because the step never said the code goes on the next screen.</p>
+
+        <h3>Task 4: Save the backup codes</h3>
+        <p>Task 4 had the most problems. Tim wrote down all 10 codes, double-checked them, and said he would keep the paper in his desk drawer, which follows the warning. He went 35 seconds over, partly because he noticed the option to print or download the codes and wasn't sure whether to use it. Jake finished on time but wrote down only 4 of the 10 codes because he assumed that was enough. He planned to keep the paper in his backpack, which only partly follows the warning, and he asked whether he could just screenshot the codes, which the instructions didn't address.</p>
+
+        <h3>Usability objective</h3>
+        <p>Mostly met. Both participants turned on 2-Step Verification and connected Google Authenticator without outside help, aside from one question the instructions answered on a second read. Safe storage of backup codes was only partly met.</p>
+        <h3>Persuasive objective</h3>
+        <p>Fully met. Both participants plan to keep 2-Step Verification on. Jake pointed to a friend whose Instagram account was hacked. Tim said his bank and Venmo are tied to his Gmail, and that the first paragraph of the introduction convinced him.</p>
+
+        <h2 id="features">Results for each tested feature</h2>
+        <dl>
+          <dt>Numbered list and one action per step</dt>
+          <dd>Neither participant lost his place or skipped a step. The change from a table to a numbered list appears to have worked.</dd>
+          <dt>Shortened introduction</dt>
+          <dd>Mixed. Tim read it fully and said it convinced him, but Jake skimmed it in about 15 seconds. The time estimate was too low for Tim.</dd>
+          <dt>Boxed backup code warning</dt>
+          <dd>Tim noticed and followed it. Jake skipped it, and his choices in Task 4 show the result. Readers who skim the opening miss a warning that appears only there.</dd>
+          <dt>Hand-drawn figures</dt>
+          <dd>Figures 3, 4, and 5 helped participants find items on screen. Jake named Figure 3 as most helpful; Tim named Figure 4, which helped him find a section he had scrolled past. Figure 1 added little for Jake, who already knew what he needed.</dd>
+          <dt>Troubleshooting table</dt>
+          <dd>Used three times (a slow text code, a code that expired while typing, and a QR code that wouldn't scan). It fixed the problem every time.</dd>
+        </dl>
+
+        <h2 id="satisfaction">Errors, help requests, and satisfaction</h2>
+        <p>Participants asked two questions during the test: Tim asked whether he had to sign in at Step 5, and Jake asked whether he could screenshot the backup codes. Errors were minor, and participants recovered quickly: one expired code, one failed QR scan, one missed section, and an incomplete set of backup codes.</p>
+        <p>Both participants rated the instructions 4 out of 5 for ease of use. For confidence in setting it up again or helping someone else, Jake rated himself 5 and Tim 4. When asked what information was missing, both pointed to Part 4: how many backup codes to save, whether a screenshot or printout is acceptable, and whether the codes expire.</p>
+
+        <h2 id="revisions">Conclusion and revisions</h2>
+        <p>For the most part, the instructions did what they were supposed to do. Step 5 and Step 16 left participants unsure what to do, Step 17 didn't prepare readers for codes that change every 30 seconds, and Part 4 needed the most work. I made these changes, all of which appear in the <a href="instructions.html">current instructions</a>:</p>
+        <ol>
+          <li>Reworded Step 5 so signing in to the app is a direct instruction instead of a conditional one.</li>
+          <li>Added to Step 15 that readers should hold the phone about a foot away from the screen.</li>
+          <li>Added to Step 16 that the 6-digit code is entered on the next screen, after clicking Next.</li>
+          <li>Added to Step 17 that readers should wait for a new code to appear and type it right away.</li>
+          <li>Stated in Part 4 that Google provides 10 backup codes and that readers should save all of them.</li>
+          <li>Stated in Part 4 whether printing, downloading, or taking a screenshot is acceptable, and that the codes don't expire.</li>
+          <li>Repeated the backup code warning in Part 4, directly before readers save their codes.</li>
+          <li>Changed the time estimate in the introduction from 5&ndash;15 minutes to 5&ndash;20 minutes.</li>
+        </ol>
+        <h3>Limitations</h3>
+        <p>These results come from only two participants who are close in age, both use iPhones, and both live with me. A future test with older users, Android users, and people who don't know me would better show how the general public handles the instructions.</p>
+      </article>
+      <nav class="page-end-nav" aria-label="Previous and next page"><a href="instructions.html">&larr; instructions</a><a href="index.html">back to eng 313 overview &uarr;</a></nav>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Parth Patel &mdash; ENG 313 B: Technical Writing, Miami University, Fall 2026 &nbsp;/&nbsp; <a href="index.html#credits">credits &amp; sources</a> &nbsp;/&nbsp; <a href="../">back to home</a></p>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="Mobile">
+    <a href="../" class="bottom-nav-item"><span class="bottom-nav-icon" aria-hidden="true">&#9651;</span><span>home</span></a>
+    <a href="index.html" class="bottom-nav-item active"><span class="bottom-nav-icon" aria-hidden="true">&#9998;</span><span>eng 313</span></a>
+    <a href="resume.html" class="bottom-nav-item"><span class="bottom-nav-icon" aria-hidden="true">&#9670;</span><span>resume</span></a>
+    <a href="../#contact" class="bottom-nav-item"><span class="bottom-nav-icon" aria-hidden="true">&#9711;</span><span>contact</span></a>
+  </nav>
+
+  <script src="../js/page.js"></script>
+</body>
+</html>
