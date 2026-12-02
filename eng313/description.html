@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Technical Description: Home Media Servers | Parth Patel</title>
+  <meta name="description" content="A technical description of home media servers by Parth Patel: hardware, network, storage, and software layers, playback, and remote access." />
+  <meta name="author" content="Parth Patel" />
+  <meta name="theme-color" content="#080c0f" />
+  <meta property="og:title" content="Technical Description: Home Media Servers | Parth Patel" />
+  <meta property="og:description" content="A technical description of home media servers by Parth Patel: hardware, network, storage, and software layers, playback, and remote access." />
+  <meta property="og:url" content="https://parthpatelportfolio.org/eng313/description.html" />
+  <meta property="og:type" content="article" />
+  <link rel="canonical" href="https://parthpatelportfolio.org/eng313/description.html" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/eng313.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="navbar" aria-label="Main">
+    <a href="../" class="nav-logo" aria-label="Parth Patel, home">pp<span class="cursor-blink">_</span></a>
+    <ul class="nav-links">
+      <li><a href="../">home</a></li>
+      <li><a href="../#about">about</a></li>
+      <li><a href="../#experience">experience</a></li>
+      <li><a href="../#projects">projects</a></li>
+      <li><a href="index.html" class="active" aria-current="true">eng 313</a></li>
+      <li><a href="../#contact">contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" aria-label="Toggle light and dark mode" title="Toggle light/dark mode">
+        <span class="theme-icon" aria-hidden="true">&#9790;</span>
+      </button>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    </div>
+  </nav>
+
+  <main id="main" class="page-wrap">
+    <div class="container">
+      <p class="breadcrumb"><a href="../">home</a><span aria-hidden="true">/</span><a href="index.html">eng 313</a><span aria-hidden="true">/</span>technical description</p>
+      <nav class="course-nav" aria-label="ENG 313 pages">
+        <a href="index.html">overview</a>
+        <a href="resume.html">resume &amp; cover letter</a>
+        <a href="description.html" aria-current="page">technical description</a>
+        <a href="instructions.html">instructions</a>
+        <a href="user-testing.html">user testing</a>
+      </nav>
+      <article class="doc">
+        <h1>Home Media Servers: A Technical Description</h1>
+        <p class="lede">A home media server works like your own private streaming service. This page explains what one is made of and how the parts work together.</p>
+
+        <div class="context-box">
+          <span class="label">note to readers</span>
+          <p><strong>Audience:</strong> readers with general computer experience who are thinking about building a home media server. You should be comfortable using a computer, but you don't need to know networking or server terms. Each term is defined the first time it appears.</p>
+          <p><strong>Type of description:</strong> a general description of an object. It covers home media servers as a whole, not one specific build, including their physical characteristics, functions, and components.</p>
+        </div>
+
+        <nav class="toc" aria-label="On this page">
+          <p>on this page</p>
+          <ol>
+            <li><a href="#introduction">Introduction</a></li>
+            <li><a href="#hardware">Hardware</a></li>
+            <li><a href="#network">The network layer</a></li>
+            <li><a href="#storage">The storage layer</a></li>
+            <li><a href="#software">The software layer</a></li>
+            <li><a href="#playback">How playback works</a></li>
+            <li><a href="#remote">Reaching the server from outside the home</a></li>
+            <li><a href="#conclusion">Conclusion</a></li>
+            <li><a href="#references">References</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="introduction">Introduction</h2>
+        <p>A home media server is a computer that stores video and audio files and sends them to other devices. On the user's end, it looks and feels like any other streaming service: open an app, scroll through the cover art, and press play. The main difference is that the files sit in the owner's house instead of a company's data center, so nothing disappears when a licensing deal runs out.</p>
+        <p>A media server has four main layers: hardware, network, storage, and software. Figure 1 shows a typical home network. A media server plugs into the switch the same way the other computers do.</p>
+        <figure>
+          <img src="../assets/eng313/description/figure-1-home-network.svg" width="810" height="400" alt="Diagram of a home network: the internet connects to a router, the router connects to a switch, and the switch connects to a media server, a desktop PC, a laptop, and a smart TV. Each device has its own private address starting with 192.168.1." />
+          <figcaption><strong>Figure 1.</strong> Typical home network layout. Original diagram; layout based on Mens (2020).</figcaption>
+        </figure>
+
+        <h2 id="hardware">Hardware</h2>
+        <p>Media server hardware does not have to be powerful. The most common choice is a repurposed small form factor (SFF) office desktop, about 290 mm deep and 90 mm wide, roughly the size of a thick hardcover book. It has a steel case that weighs a few kilograms and uses little enough power to run 24/7. Most sit near the router, connected by a short Ethernet cable. The processor matters most, because transcoding (converting a video to a different format) is the most demanding job a server does (Jellyfin Project, n.d.-a).</p>
+        <p>On the small end, a Raspberry Pi is a bare circuit board about the size of a credit card (85 by 56 mm) that can handle light libraries. On the large end is a NAS (network attached storage) unit, an enclosure that holds several hard drives in removable front-loading trays. Figure 2 compares these sizes.</p>
+        <figure>
+          <img src="../assets/eng313/description/figure-2-hardware-sizes.svg" width="800" height="390" alt="Three outlines drawn to the same scale: a small Raspberry Pi at 85 by 56 millimeters, a tall narrow small form factor PC at 90 by 290 millimeters, and a wider four-bay NAS enclosure at about 170 by 230 millimeters." />
+          <figcaption><strong>Figure 2.</strong> Server hardware size comparison. Original diagram; dimensions from Matt (2012), DaveC (2021), and Tpstech (n.d.).</figcaption>
+        </figure>
+
+        <h2 id="network">The network layer</h2>
+        <h3>Addresses</h3>
+        <p>Every device on a home network gets an IP address, a numeric label that lets other devices find it. Home networks use private ranges, usually 192.168.x.x or 10.x.x.x, that mean nothing outside the house (Rekhter et al., 1996). The router hands these out using DHCP (Dynamic Host Configuration Protocol), which lends each device an address for a set period.</p>
+        <p>This is a problem for servers. If the address changes, every client pointed at the old one stops working. Owners fix this with a DHCP reservation, a router setting that gives the server the same address every time.</p>
+        <h3>Ports</h3>
+        <p>An IP address gets traffic to the right machine, and a port number gets it to the right program on that machine. Jellyfin, a free, open-source media server, listens on port 8096 (Jellyfin Project, n.d.-b). A client needs both numbers, joined by a colon, so a Jellyfin server at 192.168.1.205 is reached at 192.168.1.205:8096.</p>
+        <h3>The switch</h3>
+        <p>A switch turns one Ethernet connection into several, but it is not just a splitter. It works at layer 2 of the OSI (Open Systems Interconnection) model, the seven-layer framework that describes how data moves across a network. The switch learns each device's MAC address (a hardware ID built into every network card) and which jack it is plugged into. Then it sends traffic only where it needs to go. This lets the server stream to several devices at once without interference (Figure 3).</p>
+        <figure>
+          <img src="../assets/eng313/description/figure-3-switch.svg" width="810" height="395" alt="Diagram of a switch with four connected devices. A green arrow shows a stream going from the media server on port 1 through the switch only to the smart TV on port 4. Dashed lines to the laptop and desktop show those ports are not used." />
+          <figcaption><strong>Figure 3.</strong> How a switch forwards traffic. Original diagram; concept based on Unwired Learning (2026).</figcaption>
+        </figure>
+
+        <h2 id="storage">The storage layer</h2>
+        <p>On smaller builds, the media sits on a drive inside the server. Larger builds keep the library on a separate NAS unit. The server connects to the NAS using a file-sharing protocol, usually SMB (Server Message Block) or NFS (Network File System), and the remote files show up like any other folder. A NAS unit commonly uses RAID (Redundant Array of Independent Disks), which spreads data across drives so that if one drive fails, the entire library isn't wiped.</p>
+
+        <h2 id="software">The software layer</h2>
+        <p>Media server software runs as a service: a program that runs in the background, starts when the machine boots, and keeps running when nobody is logged in. Once it's running, it scans the media folders, identifies each title by its file name, and pulls cover art and descriptions into its database.</p>
+
+        <h2 id="playback">How playback works</h2>
+        <ol>
+          <li>The user opens a client app on a phone, smart TV, or browser, and it connects to the server's address and port.</li>
+          <li>The server checks the user's login and returns the library from its database.</li>
+          <li>The user picks a title, and the server decides how to send it. If the client can play the file as stored, the server sends it untouched. This is <strong>direct play</strong>, and it costs the server almost nothing. If the client cannot handle the file's format, resolution, or the available bandwidth, the server <strong>transcodes</strong> it on the fly (Figure 4).</li>
+        </ol>
+        <figure>
+          <img src="../assets/eng313/description/figure-4-direct-play-vs-transcoding.svg" width="770" height="325" alt="Two flows compared. Direct play: a stored file goes through the server unchanged to a client that can play it, which is almost no work for the server. Transcoding: a stored 4K file is converted by the server into 1080p for the client, which is heavy processing work." />
+          <figcaption><strong>Figure 4.</strong> Direct play compared with transcoding. Original diagram; concept based on Fassina (2020).</figcaption>
+        </figure>
+
+        <h2 id="remote">Reaching the server from outside the home</h2>
+        <p>Home routers use Network Address Translation (NAT). Every device in the house shares one public address, and the router tracks which device started which conversation. Outbound traffic works because the router remembers who asked. Inbound traffic does not. A request from the internet carries only the household's public address, so the router has no way of knowing which internal machine it was meant for, and it drops the request. There are two common fixes.</p>
+        <p><strong>Port forwarding:</strong> the user adds a router rule that sends traffic on a given port to an internal address, for example port 8096 to 192.168.1.205. It is free, but it exposes the server to anyone scanning the internet, which leaves the login page as the only defense. It also fails under Carrier-Grade NAT (CGNAT), where several customers share one public address, so the customer's own router has no public address to forward from (Weil et al., 2012).</p>
+        <p><strong>Tunnel service:</strong> the server opens an outbound connection to an outside provider, which gives the internet a front door. Because the connection starts from inside the house, no router setup is needed and CGNAT is not an obstacle (Tailscale Inc., n.d.). The tradeoff is that traffic passes through a third party (Figure 5).</p>
+        <figure>
+          <img src="../assets/eng313/description/figure-5-port-forwarding-vs-tunnel.svg" width="790" height="320" alt="Two flows compared. Port forwarding: a remote user connects inward through the home router, which forwards port 8096 to the media server, exposing it to internet scans. Tunnel service: the media server makes an outbound connection to a tunnel provider, and the remote user connects through the provider instead." />
+          <figcaption><strong>Figure 5.</strong> Port forwarding compared with a tunnel service. Original diagram; concept based on Baudcom (2025) and Tailscale Inc. (n.d.).</figcaption>
+        </figure>
+
+        <h2 id="conclusion">Conclusion</h2>
+        <p>A home media server may look simple from the outside, and the hardware really is. The complexity is in getting all four layers to line up, and most problems trace back to one of them. The network is usually the hardest to get right, because home internet is not built for outside access.</p>
+
+        <p class="note">Want to try it? The <a href="https://jellyfin.org/docs/" target="_blank" rel="noopener">Jellyfin documentation</a> is a good free starting point.</p>
+
+        <h2 id="references">References</h2>
+        <ul class="references">
+          <li>Baudcom. (2025, May 20). <em>Router vs. firewall: What are they and when to use them.</em> <a href="https://www.baudcom.com.cn/blog/router-vs-firewall%ef%bc%9awhat-are-they-and-when-to-use-them" target="_blank" rel="noopener">https://www.baudcom.com.cn/blog/router-vs-firewall%ef%bc%9awhat-are-they-and-when-to-use-them</a></li>
+          <li>DaveC. (2021, May 28). <em>The essential mini PC &amp; NUC buying guide: Top things you should know before buying.</em> DroiX Blogs. <a href="https://droix.net/blogs/guide-mini-pc/" target="_blank" rel="noopener">https://droix.net/blogs/guide-mini-pc/</a></li>
+          <li>Fassina, A. (2020, February 20). <em>What is video transcoding: Video compression basics.</em> Bitmovin. <a href="https://bitmovin.com/blog/what-is-transcoding/" target="_blank" rel="noopener">https://bitmovin.com/blog/what-is-transcoding/</a></li>
+          <li>Jellyfin Project. (n.d.-a). <em>Hardware acceleration.</em> <a href="https://jellyfin.org/docs/general/post-install/transcoding/hardware-acceleration/" target="_blank" rel="noopener">https://jellyfin.org/docs/general/post-install/transcoding/hardware-acceleration/</a></li>
+          <li>Jellyfin Project. (n.d.-b). <em>Networking.</em> <a href="https://jellyfin.org/docs/general/post-install/networking/" target="_blank" rel="noopener">https://jellyfin.org/docs/general/post-install/networking/</a></li>
+          <li>Matt. (2012, March 13). <em>Raspberry Pi mechanical drawings &amp; dimensions.</em> Raspberry Pi Spy. <a href="https://www.raspberrypi-spy.co.uk/2012/03/mechanical-data-dimensions/" target="_blank" rel="noopener">https://www.raspberrypi-spy.co.uk/2012/03/mechanical-data-dimensions/</a></li>
+          <li>Mens, R. (2020, July 20). <em>Home network diagram: All network layouts explained.</em> LazyAdmin. <a href="https://lazyadmin.nl/home-network/home-network-diagram/" target="_blank" rel="noopener">https://lazyadmin.nl/home-network/home-network-diagram/</a></li>
+          <li>Rekhter, Y., Moskowitz, B., Karrenberg, D., de Groot, G. J., &amp; Lear, E. (1996). <em>Address allocation for private internets</em> (RFC 1918). IETF. <a href="https://www.rfc-editor.org/info/rfc1918/" target="_blank" rel="noopener">https://www.rfc-editor.org/info/rfc1918/</a></li>
+          <li>Tailscale Inc. (n.d.). <em>How Tailscale works.</em> <a href="https://tailscale.com/blog/how-tailscale-works" target="_blank" rel="noopener">https://tailscale.com/blog/how-tailscale-works</a></li>
+          <li>Tpstech. (n.d.). <em>QNAP TS-453E-8G quad core 4 bay desktop network attached storage enclosure.</em> <a href="https://www.tpstech.in/products/qnap-ts-453e-8g-quad-core-4-bay-network-attached-storage" target="_blank" rel="noopener">https://www.tpstech.in/products/qnap-ts-453e-8g-quad-core-4-bay-network-attached-storage</a></li>
+          <li>Unwired Learning. (2026). <em>Ethernet switching basics.</em> <a href="https://unwiredlearning.com/blog/ethernet-switching-basics" target="_blank" rel="noopener">https://unwiredlearning.com/blog/ethernet-switching-basics</a></li>
+          <li>Weil, J., Kuarsingh, V., Donley, C., Liljenstolpe, C., &amp; Azinger, M. (2012). <em>IANA-reserved IPv4 prefix for shared address space</em> (RFC 6598). IETF. <a href="https://datatracker.ietf.org/doc/rfc6598/" target="_blank" rel="noopener">https://datatracker.ietf.org/doc/rfc6598/</a></li>
+        </ul>
+      </article>
+      <nav class="page-end-nav" aria-label="Previous and next page"><a href="resume.html">&larr; resume &amp; cover letter</a><a href="instructions.html">instructions &rarr;</a></nav>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Parth Patel &mdash; ENG 313 B: Technical Writing, Miami University, Fall 2026 &nbsp;/&nbsp; <a href="index.html#credits">credits &amp; sources</a> &nbsp;/&nbsp; <a href="../">back to home</a></p>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="Mobile">
+    <a href="../" class="bottom-nav-item"><span class="bottom-nav-icon" aria-hidden="true">&#9651;</span><span>home</span></a>
+    <a href="index.html" class="bottom-nav-item active"><span class="bottom-nav-icon" aria-hidden="true">&#9998;</span><span>eng 313</span></a>
+    <a href="resume.html" class="bottom-nav-item"><span class="bottom-nav-icon" aria-hidden="true">&#9670;</span><span>resume</span></a>
+    <a href="../#contact" class="bottom-nav-item"><span class="bottom-nav-icon" aria-hidden="true">&#9711;</span><span>contact</span></a>
+  </nav>
+
+  <script src="../js/page.js"></script>
+</body>
+</html>
